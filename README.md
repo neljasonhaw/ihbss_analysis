@@ -6,3 +6,6 @@ Reproducible analysis code for the paper, "HIV Testing and Pre-Exposure Prophyla
 
 ## Usage
 Requires R (tested on R 4.5.3) and `tidyverse`. Run `analysis.R` directly—no external data files are needed. Unweighted counts `<5` are suppressed as `NA` to prevent disclosure.
+
+## License
+The analysis code is released under the MIT License (see `LICENSE`).
